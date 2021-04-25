@@ -14,3 +14,6 @@ Fixade så att läng till loginsida på registersida nu fungerar. Upptäckte att
 Jag hade lite svårt att förstå vad skillnaden på actions create och new, men jag fick hjälp av lärare och förstod tillslut. Eftersom att jag inte riktigt förstår mig på hur sessions fungerar gick en stor del av lektionen till att researcha/repetera det. 
 
 Det var inte mycket positivt med denna lektion, förutom att jag lyckades skapa nya formulär utan problem, samt att jag lätt kunde få hjälp när det behövdes, eftersom att lektionen skedde på plats i skolan. 
+
+v. 12-16
+Arbete med grundprojekt på E-nivå. Dokumentation för detta hittas i dokumentation.slim i mappen /grundprojekt/views
